@@ -5,8 +5,7 @@ Welcome to the Amazoo wiki!
 [Amazoo Render]() (this link doesn't work yet :P)
 
 + [MVP list](mvp-list)
-+ [Schema](schema)
-+ [Routes](routes)
++ [Database Schema](database-schema)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Frontend Routes and Components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
