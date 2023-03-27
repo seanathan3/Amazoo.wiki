@@ -1,5 +1,4 @@
 # MVP List
-***
 
 ## User Authentication (2 days)
 - Users can log in with valid credentials
