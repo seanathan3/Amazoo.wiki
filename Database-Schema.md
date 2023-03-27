@@ -47,10 +47,10 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
-| `commenter_id`  | bigint        | not null, indexed, foreign key |
-| `item_id`       | bigint        | not null, indexed, foreign key |
 | `rating`        | integer       | not null                       |
 | `body`          | string        |                                |
+| `commenter_id`  | bigint        | not null, indexed, foreign key |
+| `item_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 + `commenter_id` references `users`
