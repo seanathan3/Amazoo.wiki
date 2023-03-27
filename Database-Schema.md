@@ -12,7 +12,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many items`
-+ `has_one cart`
++ `has_many cart_items`
 + `has_many reviews`
 
 ## `items`
@@ -23,8 +23,37 @@
 | `description`   | string        | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
++ `has_many cart_items`
 + `has_many reviews`
 
-## `cart`
+## `cart_items`
+| **column name | **data type** | **details**                    |
+|---------------|---------------|--------------------------------|
+| `id`          | bigint        | not null, primary key          |
+| `quantity`    | integer       | not null                       |
+| `user_id`     | bigint        | not null, indexed, foreign key |
+| `item_id`     | bigint        | not null, indexed, foreign key |
+| `created_at`  | datetime      | not null                       |
+| `updated_at`  | datetime      | not null                       |
++ `user_id` references `users`
++ `item_id` references `items`
++ index on `[:cart_id, :item_id], unique: true`
++ `belongs_to user`
++ `belongs_to item`
+
 
 ## `reviews`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `commenter_id`  | bigint        | not null, indexed, foreign key |
+| `item_id`       | bigint        | not null, indexed, foreign key |
+| `rating`        | integer       | not null                       |
+| `body`          | string        |                                |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
++ `commenter_id` references `users`
++ `item_id` references `items`
++ index on `[:commenter_id, :item_id], unique: true`
++ `belongs_to user`
++ `belongs_to item`
