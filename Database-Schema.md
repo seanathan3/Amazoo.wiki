@@ -19,6 +19,7 @@
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
+| `name`          | string        | not null              |
 | `price`         | float         | not null              |
 | `description`   | string        | not null              |
 | `created_at`    | datetime      | not null              |
