@@ -2,7 +2,7 @@ Welcome to the Amazoo wiki!
 
 # Amazoo Proposal
 
-[Amazoo Render]() (this link doesn't work yet :P)
+[Amazoo Render]() (this link doesn't work yet)
 
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
