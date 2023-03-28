@@ -1,1 +1,8 @@
-Welcome to Backend Routes!
+
+`users`
+
+`items`
+
+`cart_items`
+
+`reviews`
