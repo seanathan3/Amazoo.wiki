@@ -1,25 +1,25 @@
 ## Frontend Routes
 
-`/` - splash
++ `/` - splash
 
-`/login` - LogIn Form
++ `/login` - Login Form
 
-`/signup` - SignUp Form
++ `/signup` - Signup Form
 
-`/checkout` - CheckOut Page
++ `/checkout` - Checkout Page
 
 
 ## Components
 
-`<NavBar />`
-+ `<SearchBar />`
-+ `<NavLinks />`
++ `<NavBar />`
+  + `<SearchBar />`
+  + `<NavLinks />`
 
 
-`<ItemCard />`
++ `<ItemCard />`
 
-`<SignInForm>`
-`<LogInForm>`
++ `<SignInForm>`
++ `<LogInForm>`
 
 
 
