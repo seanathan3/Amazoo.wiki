@@ -4,7 +4,7 @@ Welcome to the Amazoo wiki!
 
 [Amazoo Render]() (this link doesn't work yet)
 
-+ [Feature list](feature-list)
++ [Feature List](feature-list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
