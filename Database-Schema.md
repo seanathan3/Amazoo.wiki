@@ -21,7 +21,7 @@
 | `id`            | bigint        | not null, primary key |
 | `name`          | string        | not null              |
 | `price`         | float         | not null              |
-| `description`   | string        | not null              |
+| `description`   | text          | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 + `has_many cart_items`
@@ -48,7 +48,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
 | `rating`        | integer       | not null                       |
-| `body`          | string        |                                |
+| `body`          | text.         |                                |
 | `commenter_id`  | bigint        | not null, indexed, foreign key |
 | `item_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
