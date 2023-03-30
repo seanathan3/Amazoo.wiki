@@ -1,5 +1,7 @@
 # Feature List
 
+Amazoo is an Amazon clone where users can browse and purchase from a selection of exotic animals.
+
 ### 1. Hosting on Render (0.5 days)
 
 
