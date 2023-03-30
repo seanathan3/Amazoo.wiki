@@ -8,6 +8,8 @@
 
 + `/checkout` - Checkout Page
 
++ `/items/:itemId` - Item Page
+
 
 ## Components
 
@@ -15,8 +17,13 @@
   + `<SearchBar />`
   + `<NavLinks />`
 
++ `<DisplayCard />`
 
-+ `<ItemCard />`
++ `<Cart />`
+  + `<CartItem />`
+
++ `<CheckoutList />`
+  + `<CheckoutItem />`
 
 + `<SignInForm>`
 + `<LogInForm>`
