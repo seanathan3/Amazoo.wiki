@@ -28,14 +28,14 @@
 + `has_many reviews`
 
 ## `cart_items`
-| **column name | **data type** | **details**                    |
-|---------------|---------------|--------------------------------|
-| `id`          | bigint        | not null, primary key          |
-| `quantity`    | integer       | not null                       |
-| `user_id`     | bigint        | not null, indexed, foreign key |
-| `item_id`     | bigint        | not null, indexed, foreign key |
-| `created_at`  | datetime      | not null                       |
-| `updated_at`  | datetime      | not null                       |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `quantity`      | integer       | not null                       |
+| `user_id`       | bigint        | not null, indexed, foreign key |
+| `item_id`       | bigint        | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 + `user_id` references `users`
 + `item_id` references `items`
 + index on `[:cart_id, :item_id], unique: true`
