@@ -6,6 +6,8 @@
 
 + `/signup` - Signup Form
 
++ `/:categoryName` - Category Page
+
 + `/checkout` - Checkout Page
 
 + `/items/:itemId` - Item Page
