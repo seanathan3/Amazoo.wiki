@@ -39,37 +39,37 @@
             4: {
                 id: 4,
                 quantity: 3,
-                user_id: 5,
-                item_id: 42
+                userId: 5,
+                itemId: 42
             },
             12: {
                 id: 12,
                 quantity: 1,
-                user_id: 12,
-                item_id: 42,
+                userId: 12,
+                itemId: 42,
             },
             19: {
                 id: 19,
                 quantity: 16,
-                user_id: 1,
-                item_id: 189
+                userId: 1,
+                itemId: 189
             }
         },
         reviews: {
             54: {
                 id: 54,
                 rating: 4,
-                body: "Loving my purchase, but unfortunately I can't fit them all in my house's fishtank! I left one in the pool in the park.",
+                body: "Loving my purchase, but unfortunately I can't fit them all in my house's fish tank! I left one in the pool in the park.",
                 commenter_id: 5,
-                item_id: 189
+                itemId: 189
 
             },
             66: {
                 id: 66,
                 rating: 2,
                 body: "Make sure you don't leave your mountain lion alone with your pets. I miss you, Rex.",
-                commenter_id: 12,
-                item_id: 42
+                commenterId: 12,
+                itemId: 42
             }
         }
     },
