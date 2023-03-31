@@ -2,26 +2,36 @@
 + `/` - splash
 
   + `<NavBar />`
+
     + `<SearchBar />`
+
     + `<NavLinks />`
+
   + `<DisplayCard />`
+
   + `<Cart />`
+
     + `<CartItem />`
+
 
 + `/login` - Login Form
 
   + `<LogInForm>`
 
+
 + `/signup` - Signup Form
 
   + `<SignUpForm>`
 
+
 + `/:categoryName` - Category Page
+
 
 + `/checkout` - Checkout Page
 
   + `<CheckoutList />`
     + `<CheckoutItem />`
+
 
 + `/items/:itemId` - Item Page
 
