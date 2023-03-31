@@ -15,7 +15,7 @@
    + `<SignUpForm>`
 
 
-+ `/:categoryName` - Category Page
++ `/category/:categoryName` - Category Page
 
 
 + `/checkout` - Checkout Page
