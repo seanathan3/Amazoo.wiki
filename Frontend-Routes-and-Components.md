@@ -1,36 +1,26 @@
 
 + `/` - splash
-
-  + `<NavBar />`
-
-    + `<SearchBar />`
-
-    + `<NavLinks />`
-
-  + `<DisplayCard />`
-
-  + `<Cart />`
-
-    + `<CartItem />`
-
+   + `<NavBar />`
+   +   `<SearchBar />`
+   +   `<NavLinks />`
+   + `<DisplayCard />`
+   + `<Cart />`
+   +   `<CartItem />`
 
 + `/login` - Login Form
-
-  + `<LogInForm>`
+   + `<LogInForm>`
 
 
 + `/signup` - Signup Form
-
-  + `<SignUpForm>`
+   + `<SignUpForm>`
 
 
 + `/:categoryName` - Category Page
 
 
 + `/checkout` - Checkout Page
-
-  + `<CheckoutList />`
-    + `<CheckoutItem />`
+   + `<CheckoutList />`
+   +    `<CheckoutItem />`
 
 
 + `/items/:itemId` - Item Page
