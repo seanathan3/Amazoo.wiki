@@ -24,6 +24,7 @@
 | `description`   | text          | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
++ index on `name, unique: true`
 + `has_many cart_items`
 + `has_many reviews`
 
