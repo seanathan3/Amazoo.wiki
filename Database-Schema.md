@@ -16,14 +16,14 @@
 + `has_many reviews`
 
 ## `items`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `name`          | string        | not null              |
-| `price`         | float         | not null              |
-| `description`   | text          | not null              |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**               |
+|-----------------|---------------|-----------------------    |
+| `id`            | bigint        | not null, primary key     |
+| `name`          | string        | not null, indexed, unique |
+| `price`         | float         | not null                  |
+| `description`   | text          | not null                  |
+| `created_at`    | datetime      | not null                  |
+| `updated_at`    | datetime      | not null                  |
 + `has_many cart_items`
 + `has_many reviews`
 
