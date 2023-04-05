@@ -16,6 +16,7 @@
 
 ### `items`
 + `GET /api/items/` - returns relevant items (filtered)
++ `GET /api/items/:id` - view item details
 + `GET /api/items/:id/reviews` - returns reviews for given item
 
 ### `cart_items`
