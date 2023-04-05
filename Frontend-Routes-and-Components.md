@@ -3,6 +3,7 @@
    + `<NavBar />`
    +   `<SearchBar />`
    +   `<NavLinks />`
+   + `<ItemIndex />`
    + `<DisplayCard />`
    + `<Cart />`
    +   `<CartItem />`
