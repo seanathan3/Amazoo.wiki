@@ -9,11 +9,11 @@
      + `<CartItem />`
 
 + `/login`
-   + `<LogInFormPage>`
+   + `<LogInFormPage />`
 
 
 + `/signup`
-   + `<SignUpFormPage>`
+   + `<SignUpFormPage />`
 
 
 + `/category/:categoryName`
