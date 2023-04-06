@@ -1,12 +1,12 @@
 
 + `/` - splash
    + `<NavBar />`
-   +   `<SearchBar />`
-   +   `<NavLinks />`
+     + `<SearchBar />`
+     + `<NavLinks />`
    + `<ItemIndex />`
      + `<DisplayCard />`
    + `<CartIndex />`
-   +   `<CartItem />`
+     + `<CartItem />`
 
 + `/login`
    + `<LogInFormPage>`
