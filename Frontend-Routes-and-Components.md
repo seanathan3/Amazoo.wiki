@@ -4,27 +4,32 @@
    +   `<SearchBar />`
    +   `<NavLinks />`
    + `<ItemIndex />`
-   + `<DisplayCard />`
-   + `<Cart />`
+     + `<DisplayCard />`
+   + `<CartIndex />`
    +   `<CartItem />`
 
-+ `/login` - Login Form
-   + `<LogInForm>`
++ `/login`
+   + `<LogInFormPage>`
 
 
-+ `/signup` - Signup Form
-   + `<SignUpForm>`
++ `/signup`
+   + `<SignUpFormPage>`
 
 
-+ `/category/:categoryName` - Category Page
++ `/category/:categoryName`
+  + `<ItemIndex />`
+    + `<DisplayCard />`
 
 
-+ `/checkout` - Checkout Page
++ `/checkout`
    + `<CheckoutList />`
    +    `<CheckoutItem />`
 
 
-+ `/items/:itemId` - Item Page
++ `/items/:itemId`
+  + `<ItemPage />`
+    + `<ReviewList />`
+      + `<Review />`
 
 
 
