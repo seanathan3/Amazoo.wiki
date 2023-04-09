@@ -24,7 +24,7 @@
 + `GET /api/users/:user_id/cart_items/` - view cart items
 
 ### `reviews`
-+ `GET /api/reviews/` - returns relevant reviews (filtered)
++ `GET /api/items/:item_id/reviews/` - returns relevant reviews (filtered)
 + `POST /api/reviews/` - post a new review
 + `PATCH /api/reviews/:id/` - edit a review
 + `DELETE /api/reviews/:id/` - delete a review
