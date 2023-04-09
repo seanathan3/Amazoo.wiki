@@ -2,7 +2,6 @@
 
 + GET / - StaticPagesController#FrontendIndex
 
-
 ## API Endpoints
 
 ### `users`
@@ -18,10 +17,10 @@
 + `GET /api/items/:id` - view item details & reviews
 
 ### `cart_items`
++ `GET /api/users/:user_id/cart_items/` - view cart items
 + `POST /api/cart_items` - add an item to the cart
 + `PATCH /api/cart_items/:id` - edit quantity of cart items
 + `DELETE /api/cart_items/:id` - delete a cart item
-+ `GET /api/users/:user_id/cart_items/` - view cart items
 
 ### `reviews`
 + `GET /api/items/:item_id/reviews/` - returns relevant reviews (filtered)
