@@ -23,7 +23,7 @@
 
 + `/checkout`
    + `<CheckoutList />`
-   +    `<CheckoutItem />`
+   +    `<CheckoutCard />`
 
 
 + `/items/:itemId`
