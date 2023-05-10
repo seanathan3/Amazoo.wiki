@@ -1,6 +1,6 @@
 # Welcome to the Amazoo wiki!
 
-[Live Link](www.amazoo.onrender.com)
+[Live Link](https://amazoo.onrender.com/)
 
 + [Feature List](feature-list)
 + [Database Schema](database-schema)
