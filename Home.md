@@ -1,8 +1,6 @@
-Welcome to the Amazoo wiki!
+# Welcome to the Amazoo wiki!
 
-# Amazoo Proposal
-
-[Amazoo Render]() (this link doesn't work yet)
+[Live Link](amazoo.onrender.com)
 
 + [Feature List](feature-list)
 + [Database Schema](database-schema)
